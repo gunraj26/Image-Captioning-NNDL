@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.pyc
+part2_rnn/venv/
+part3_transformer/venv/
+part2_rnn/checkpoints/
+part3_transformer/checkpoints/
+
+# Editor
+.vscode/
+
+data/
